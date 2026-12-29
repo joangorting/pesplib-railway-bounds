@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "pesplib-railway-bounds: Exact Solver-Free Dual Lower-Bound Certificates and Pure Lean 4.36.0 Verification for All 22 PESPlib Railway and Bus Timetabling Benchmarks"
+message: "If you use these certificates, verifiers, or Lean 4 formalization, please cite this release."
+type: software
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+authors:
+  - family-names: "Houlberg"
+    given-names: "Anders"
+    email: "anders@ainders.dk"
+    orcid: "https://orcid.org/0009-0001-5943-3957"
+    affiliation: "Ainders Math Lab, Copenhagen, Denmark"
+keywords:
+  - periodic event scheduling problem
+  - PESP
+  - PESPlib
+  - railway timetabling
+  - flip inequalities
+  - exact dual certificates
+  - Lean 4

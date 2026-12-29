@@ -1,0 +1,6 @@
+name = "pesplib_cert"
+version = "1.0.0"
+defaultTargets = ["PESPLibCert"]
+
+[[lean_lib]]
+name = "PESPLibCert"
